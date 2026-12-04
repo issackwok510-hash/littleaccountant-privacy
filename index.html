@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小記帳 Little Accountant — 私隱權政策 / Privacy Policy</title>
+<style>
+  :root { --ink:#3f3327; --muted:#7d6b57; --line:#e8dcc8; --bg:#fffdf8; --accent:#e8a33d; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font-family: -apple-system, "Segoe UI", "PingFang HK", "Microsoft JhengHei", Roboto, sans-serif;
+         line-height:1.75; }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 40px 22px 80px; }
+  header { border-bottom: 3px solid var(--accent); padding-bottom: 18px; margin-bottom: 28px; }
+  h1 { font-size: 26px; margin: 0 0 6px; }
+  .sub { color: var(--muted); font-size: 14px; }
+  h2 { font-size: 19px; margin: 34px 0 10px; padding-left: 10px; border-left: 4px solid var(--accent); }
+  h3 { font-size: 15px; margin: 20px 0 6px; color:#5c4a36; }
+  p, li { font-size: 15px; }
+  ul { padding-left: 22px; }
+  table { width:100%; border-collapse: collapse; margin: 12px 0; font-size: 14px; }
+  th, td { border:1px solid var(--line); padding: 9px 10px; text-align:left; vertical-align: top; }
+  th { background:#fdf6e9; }
+  .note { background:#fdf6e9; border:1px solid var(--line); border-radius:10px; padding:12px 14px; font-size:14px; }
+  a { color:#b9771f; }
+  hr { border:0; border-top:1px solid var(--line); margin: 46px 0; }
+  footer { color: var(--muted); font-size: 13px; margin-top: 40px; }
+  .en h1 { font-size: 23px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>小記帳 Little Accountant — 私隱權政策</h1>
+  <div class="sub">生效日期：2026 年 12 月 3 日　·　最後更新：2026 年 12 月 3 日</div>
+</header>
+
+<p>本私隱權政策說明「小記帳」（英文名稱 Little Accountant，Android 套件名稱 <code>com.echo.littleaccountant</code>，以下簡稱「本應用程式」）如何處理你的資料。我們的原則是：<strong>你的記帳資料只留在你的裝置，不會上傳到我們的伺服器。</strong></p>
+
+<div class="note">簡單講：本應用程式沒有帳戶系統、沒有廣告 SDK、沒有分析工具，也不會出售或分享你的個人資料。所有帳目、分類、備註、遊戲進度及設定，均儲存在你手機內的應用程式私人空間。</div>
+
+<h2>1. 我們收集及處理的資料</h2>
+
+<table>
+  <tr><th>資料類型</th><th>用途</th><th>存放位置</th><th>是否上傳</th></tr>
+  <tr>
+    <td>記帳資料（金額、分類、備註、日期、貨幣、相片路徑）</td>
+    <td>提供記帳、統計、日曆及匯出功能</td>
+    <td>你裝置內的應用程式資料庫</td>
+    <td>否</td>
+  </tr>
+  <tr>
+    <td>應用程式設定（語言、貨幣、主題、遊戲進度、金幣／鑽石）</td>
+    <td>記住你的偏好及遊戲狀態</td>
+    <td>你裝置內的應用程式儲存空間</td>
+    <td>否</td>
+  </tr>
+  <tr>
+    <td>付款通知內容（僅來自你授權的付款／銀行應用程式）</td>
+    <td>自動建立「待確認」記帳記錄，讓你核對</td>
+    <td>你裝置內；我們不會讀取或傳送</td>
+    <td>否</td>
+  </tr>
+  <tr>
+    <td>你主動選擇的相片（單據或八達通交易紀錄截圖）</td>
+    <td>在裝置上以 Google ML Kit 進行文字辨識，填入金額／商戶</td>
+    <td>只在辨識期間暫存於裝置</td>
+    <td>否</td>
+  </tr>
+  <tr>
+    <td>匯率查詢（貨幣代號）</td>
+    <td>顯示即時匯率</td>
+    <td>不儲存個人資料</td>
+    <td>只傳送貨幣代號至匯率服務</td>
+  </tr>
+</table>
+
+<h2>2. 通知存取權限（付款通知擷取）</h2>
+<p>如你選擇開啟「通知存取」權限，本應用程式會讀取<strong>付款及銀行類應用程式</strong>（例如 AlipayHK、PayMe、八達通、銀行 App）發出的通知，從中抽取金額及商戶，建立一筆「待確認」記錄。</p>
+<ul>
+  <li>我們<strong>不會</strong>讀取或記錄其他應用程式（例如 WhatsApp、Telegram、社交媒體）的通知；這些應用程式的通知會被直接忽略。</li>
+  <li>通知內容只會存放在你的裝置，不會上傳。</li>
+  <li>此權限完全自願，你亦可隨時在 Android「設定 → 通知 → 裝置與應用程式通知 → 小記帳」中關閉。</li>
+  <li>如你關閉此權限，本應用程式仍可正常手動記帳。</li>
+</ul>
+
+<h2>3. 相機及相片</h2>
+<p>只有在你主動按下「拍照」或「選擇相片」時，本應用程式才會取得該張圖片，用於單據或八達通交易紀錄的文字辨識。所有辨識均在<strong>你的裝置上</strong>進行（Google ML Kit 裝置端模型），圖片不會上傳到我們或第三方伺服器。你不會被迫開啟相機權限。</p>
+
+<h2>4. 網絡連線</h2>
+<p>本應用程式只在以下情況使用互聯網：</p>
+<ul>
+  <li><strong>匯率更新</strong>：向 <code>open.er-api.com</code> 要求貨幣匯率。請求只包含貨幣代號，不包含你的記帳內容；該服務作為一般網頁服務，會看到你的 IP 位址。</li>
+  <li><strong>開啟外部連結</strong>：例如你按下私隱權政策或商店評分連結時，會以瀏覽器或 Play 商店開啟。</li>
+</ul>
+<p>除此之外，本應用程式不會背景連線、不會上傳你的資料。</p>
+
+<h2>5. 第三方元件</h2>
+<ul>
+  <li><strong>Google ML Kit（文字辨識）</strong>：在裝置上執行光學字元辨識。首次使用時可能需要下載辨識模型。詳情請參閱 Google 的私隱政策。</li>
+  <li><strong>Android 系統元件</strong>：通知存取、相片選擇器、檔案分享等均由 Android 系統提供。</li>
+</ul>
+<p>本應用程式<strong>沒有</strong>加入廣告 SDK、行為分析 SDK、社交登入或第三方追蹤工具。</p>
+
+<h2>6. 資料分享</h2>
+<p>我們不會出售、出租或與任何第三方分享你的記帳資料。只有在以下情況才可能披露：你主動使用「分享截圖」功能（由你選擇分享到哪個應用程式），或法律要求。</p>
+
+<h2>7. 資料保留與刪除</h2>
+<ul>
+  <li>資料會一直保留在你的裝置，直到你刪除記錄、使用設定頁的「清除所有資料」，或解除安裝本應用程式。</li>
+  <li>解除安裝後，應用程式資料庫及設定會一併移除，我們沒有備份副本。</li>
+  <li>匯出的 CSV 檔案由你自行保管。</li>
+</ul>
+
+<h2>8. 保安</h2>
+<p>資料儲存在 Android 應用程式沙盒內，只有本應用程式可以存取。建議你為手機設定螢幕鎖定，並定期備份重要資料。</p>
+
+<h2>9. 兒童</h2>
+<p>本應用程式並非以兒童為目標對象，我們不會故意收集兒童的個人資料。</p>
+
+<h2>10. 你的權利</h2>
+<p>由於資料只存放在你的裝置，你可以直接在本應用程式內查閱、修改及刪除。如你對本政策有任何疑問，可透過 Google Play 商店頁面「開發人員聯絡資料」所列的電郵與我們聯絡。</p>
+
+<h2>11. 政策更新</h2>
+<p>如本政策有重大變更，我們會更新本頁的「最後更新」日期，並在應用程式更新說明中註明。</p>
+
+<hr>
+
+<div class="en">
+<header>
+  <h1>Little Accountant — Privacy Policy</h1>
+  <div class="sub">Effective date: 3 December 2026 · Last updated: 3 December 2026</div>
+</header>
+
+<p>This policy explains how <strong>Little Accountant</strong> (“the app”, Android package <code>com.echo.littleaccountant</code>) handles your information. Our principle is simple: <strong>your records stay on your device and are never uploaded to our servers.</strong></p>
+
+<div class="note">In short: there is no account system, no advertising SDK and no analytics. Your entries, categories, notes, game progress and settings are stored only in the app's private storage on your phone.</div>
+
+<h2>1. Information we process</h2>
+<table>
+  <tr><th>Data</th><th>Purpose</th><th>Where it lives</th><th>Uploaded?</th></tr>
+  <tr><td>Entries (amount, category, note, date, currency, photo path)</td><td>Bookkeeping, statistics, calendar, export</td><td>Local app database</td><td>No</td></tr>
+  <tr><td>Settings (language, currency, theme, coins/gems)</td><td>Remember your preferences and game state</td><td>Local app storage</td><td>No</td></tr>
+  <tr><td>Payment notifications from payment/bank apps you allow</td><td>Create a “to confirm” entry for you to review</td><td>Local only</td><td>No</td></tr>
+  <tr><td>Photos you pick (receipts or Octopus screenshots)</td><td>On-device OCR with Google ML Kit</td><td>Temporary, on device</td><td>No</td></tr>
+  <tr><td>Currency codes for rates</td><td>Show live exchange rates</td><td>No personal data stored</td><td>Currency codes only</td></tr>
+</table>
+
+<h2>2. Notification access</h2>
+<p>If you enable notification access, the app reads notifications <strong>only from payment and banking apps</strong> (e.g. AlipayHK, PayMe, Octopus, banks) to extract the amount and merchant and create a pending entry. Notifications from messaging or social apps (e.g. WhatsApp, Telegram, Instagram) are ignored and never recorded. Content stays on your device and the permission can be revoked at any time in Android Settings. The app works without it.</p>
+
+<h2>3. Camera and photos</h2>
+<p>The camera or photo picker is used only when you tap “Camera” or “Gallery”, to OCR a receipt or Octopus screenshot. Recognition runs entirely on your device; images are not uploaded anywhere.</p>
+
+<h2>4. Network</h2>
+<p>The app connects to <code>open.er-api.com</code> to fetch exchange rates (currency codes only, no personal data; the service sees your IP address as with any website). It never uploads your records.</p>
+
+<h2>5. Third-party components</h2>
+<p>Google ML Kit (on-device text recognition) and standard Android system components (notification access, photo picker, file sharing). There are no ad, analytics or tracking SDKs.</p>
+
+<h2>6. Sharing</h2>
+<p>We do not sell, rent or share your records. Data leaves the app only when you choose to share a screenshot, or where required by law.</p>
+
+<h2>7. Retention and deletion</h2>
+<p>Data remains on your device until you delete entries, use “Clear all data” in Settings, or uninstall the app. Uninstalling removes the database and settings; we hold no copies.</p>
+
+<h2>8. Security</h2>
+<p>Data is stored in the Android app sandbox, accessible only to the app. Please use a screen lock and keep backups of anything important.</p>
+
+<h2>9. Children</h2>
+<p>The app is not directed to children and we do not knowingly collect children's data.</p>
+
+<h2>10. Your rights</h2>
+<p>Because data lives on your device, you can view, edit and delete it directly in the app. For any question about this policy, contact us using the developer email shown on the Google Play listing.</p>
+
+<h2>11. Changes</h2>
+<p>If this policy changes materially, we will update the “Last updated” date above and note it in the app's release notes.</p>
+</div>
+
+<footer>
+  小記帳 Little Accountant · com.echo.littleaccountant · 本頁可自由引用，請勿修改內容後冒充官方版本。
+</footer>
+
+</div>
+</body>
+</html>
